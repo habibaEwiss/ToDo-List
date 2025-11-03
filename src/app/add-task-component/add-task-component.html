@@ -1,0 +1,32 @@
+ <form class="taskForm" [formGroup]="taskForm" (ngSubmit)="saveFormInLocalStorage()">
+    
+      <mat-form-field appearance="outline">
+        <mat-label>Title</mat-label>
+        <input matInput formControlName="title">
+       <mat-error>
+        @if(taskForm.get('title')?.hasError('required')){
+            Title is required
+        }
+       </mat-error> 
+
+      </mat-form-field>
+
+      <mat-form-field appearance="outline">
+        <mat-label>Description</mat-label>
+        <textarea matInput formControlName="description"></textarea>
+      </mat-form-field>
+
+      <mat-form-field appearance="outline">
+        <mat-label>Deadline</mat-label>
+        <input matInput type="date" formControlName="dueDate">
+      </mat-form-field>
+
+      <mat-checkbox formControlName="status">Completed</mat-checkbox>
+
+      <div class="taskForm_btn">
+        <button mat-raised-button color="primary" type="submit" [disabled]="taskForm.invalid" (click)="addOrUpdateTask()">Save</button>
+        <button mat-stroked-button color="warn" type="button" (click)="resetForm()">
+          <mat-icon>delete</mat-icon> Clear
+        </button>
+      </div>
+    </form>

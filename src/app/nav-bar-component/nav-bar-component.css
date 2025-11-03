@@ -1,0 +1,10 @@
+.NavBar_spacer{
+    flex: 1 1 auto;
+}
+.NavBar{
+    background-color: rgb(33, 141, 204);
+    color: white;
+}
+.mdc-button .mdc-button__label {
+    color: white;
+}

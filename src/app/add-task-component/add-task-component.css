@@ -1,0 +1,26 @@
+.taskForm{
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 400px;
+  margin: 0 auto;
+  background-color: rgba(240, 238, 238, 0.503);
+  padding: 20px;
+  border-radius: 12px;;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-top: 3rem;
+}
+.taskForm_btn{
+    display: flex;
+    gap: 10px;
+    justify-content: flex-start;
+
+}
+button.mat-mdc-raised-button.mat-primary {
+  background-color: #1976d2 !important; 
+  color: white !important;
+}
+
+button.mat-mdc-raised-button.mat-primary:hover {
+  background-color: #1565c0 !important; 
+}
